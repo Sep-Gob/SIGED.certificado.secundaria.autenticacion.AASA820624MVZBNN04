@@ -1,0 +1,2 @@
+# SIGED.certificado.secundaria.autenticacion.AASA820624MVZBNN04
+AASA820624MVZBNN04
